@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--==================== DOCUMENT SETUP ====================-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iruma Vitale — VTuber &amp; Video Editor</title>
+<meta name="description" content="Portfolio of a VTuber and creative: selected work, services and contact. Edit this description in index.html.">
+<meta name="theme-color" content="#080D18">
+<!-- Social sharing: replace the content values below, then add assets/img/og-cover.jpg if you want a preview image -->
+<meta property="og:title" content="Iruma Vitale — VTuber &amp; Video Editor">
+<meta property="og:description" content="Selected work, services and contact.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!--==================== HEADER ====================-->
+<header class="site-header" id="site-header">
+  <a class="wordmark" href="#top">Iruma Vitale</a>
+  <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span></button>
+  <nav class="site-nav" id="site-nav" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#experience">Journey</a>
+    <a href="#projects">My Work</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+<!--==================== HERO ====================-->
+<section class="hero is-dark" id="hero" aria-labelledby="hero-title">
+  <span class="hero__circle" aria-hidden="true"></span>
+  <img class="hero__model" src="assets/img/vtuber-model.png" width="986" height="1007" alt="VTuber model: a white-haired character with cat ears, blue eyes, a small top hat and a navy military-style jacket" fetchpriority="high">
+  <div class="wrap hero__copy">
+    <p class="label">VTuber / Creative</p>
+    <p class="hero__intro">I do stuff.</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#contact">Get in touch</a>
+      <a class="btn" href="#projects">View my work</a>
+    </div>
+    <ul class="socials" aria-label="Social links">
+      <li><a data-social="twitch" hidden>Twitch</a></li>
+      <li><a data-social="youtube" hidden>YouTube</a></li>
+      <li><a data-social="x" hidden>X</a></li>
+    </ul>
+  </div>
+  <h1 class="hero__title" id="hero-title">Iruma Vitale</h1>
+  <a class="hero__scroll label" href="#about">Scroll</a>
+</section>
+
+<!--==================== ABOUT ====================-->
+<section class="section is-light" id="about" aria-labelledby="about-title">
+  <div class="wrap about">
+    <h2 class="h-display" id="about-title">About me</h2>
+    <div class="about__text reveal">
+      <!-- EDIT: replace this sample biography -->
+      <p>I'm a video editor and digital creator passionate about turning ideas into compelling visual stories. I blend creativity, storytelling, and attention to detail to make every project stand out.</p>
+      <p class="about__approach">Let's create something unforgettable together. Open to collaborations with creators, brands, and businesses.</p>
+    </div>
+    <figure class="about__figure reveal">
+      <img src="assets/img/vt3.png" width="986" height="1007" loading="lazy" alt="Close crop of the VTuber model's face and hat">
+    </figure>
+    <dl class="facts reveal">
+      <div><dt>Based</dt><dd>Asia</dd></div>
+      <div><dt>Active since</dt><dd>2020</dd></div>
+      <div><dt>Languages</dt><dd>English, Hindi</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!--==================== EXPERIENCE ====================-->
+<!-- Experience and timeline are combined: one dated list. Delete this whole section (and its nav link) if unused. -->
+<!--==================== TIMELINE ====================-->
+<section class="section is-dark" id="experience" aria-labelledby="exp-title">
+  <div class="wrap">
+    <h2 class="h-display" id="exp-title">Journey</h2>
+    <ol class="timeline">
+      <li class="reveal"><time>2025 – Now</time><h3>Freelance Editor</h3><p>Mostly doing odd jobs.</p></li>
+      <li class="reveal"><time>2022 – 2025</time><h3>Project Starscape</h3><p>I ran 2 fanpages and managed branch servers, while posting once a week or month.</p></li>
+      <li class="reveal"><time>2020 – 2022</time><h3>Server Administrator</h3><p>During this period, I worked as a server administrator for BugWheel.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!--==================== SKILLS ====================-->
+<!-- Skills and toolkit are combined: grouped plain lists, no ratings. -->
+<!--==================== TOOLKIT ====================-->
+<section class="section is-light" id="skills" aria-labelledby="skills-title">
+  <div class="wrap">
+    <h2 class="h-display" id="skills-title">Toolkit</h2>
+    <div class="toolkit">
+      <div class="reveal"><h3>VIDEO EDITING</h3><ul><li>Short form content</li><li>Long form content</li></ul></div>
+      <div class="reveal"><h3>TECHNICAL</h3><ul><li>Discord Server Management</li><li>Custom Bot Development</li></ul></div>
+      <div class="reveal"><h3>STREAMING</h3><ul><li>Moderation</li><li>OBS setup</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!--==================== PROJECTS ====================-->
+<!-- Featured work is combined with this gallery: the projects are edited in assets/js/projects.js; "featured: true" makes a tile double width. -->
+<!--==================== FEATURED WORK ====================-->
+<section class="section is-dark" id="projects" aria-labelledby="work-title">
+  <div class="wrap">
+    <h2 class="h-display" id="work-title">My work</h2>
+    <div class="filters" id="project-filters" role="group" aria-label="Filter projects"></div>
+    <div class="grid" id="project-grid"></div>
+    <p class="empty" id="project-empty" hidden>No projects in this category yet.</p>
+  </div>
+</section>
+
+<!--==================== SERVICES ====================-->
+<section class="section is-light" id="services" aria-labelledby="services-title">
+  <div class="wrap services">
+    <h2 class="h-display" id="services-title">Services</h2>
+    <p class="services__lead">Sample services. Edit the names and details to match what you actually offer.</p>
+    <ul class="service-list">
+      <li><button class="service" type="button" data-title="Sample service one" data-text="Describe this service: what is included, turnaround, and how to start."><span>Sample service one</span><i class="arrow" aria-hidden="true"></i></button></li>
+      <li><button class="service" type="button" data-title="Sample service two" data-text="Describe this service: what is included, turnaround, and how to start."><span>Sample service two</span><i class="arrow" aria-hidden="true"></i></button></li>
+      <li><button class="service" type="button" data-title="Sample service three" data-text="Describe this service: what is included, turnaround, and how to start."><span>Sample service three</span><i class="arrow" aria-hidden="true"></i></button></li>
+    </ul>
+  </div>
+</section>
+
+<!--==================== CONTACT ====================-->
+<section class="section contact is-dark" id="contact" aria-labelledby="contact-title">
+  <span class="contact__circle" aria-hidden="true"></span>
+  <h2 class="contact__title" id="contact-title">CONTACT</h2>
+  <div class="wrap contact__body">
+    <p>Open for collaborations and commissions. Send a message and I will reply.</p>
+    <a class="btn btn--primary" id="contact-email" href="mailto:work.iruma@gmail.com">work.iruma@gmail.com</a>
+    <ul class="socials" aria-label="Social links">
+      <li><a data-social="twitch" hidden>Twitch</a></li>
+      <li><a data-social="youtube" hidden>YouTube</a></li>
+      <li><a data-social="x" hidden>X</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<!--==================== DETAIL DIALOG ====================-->
+<dialog class="dialog" id="detail" aria-labelledby="detail-title">
+  <button class="dialog__close" id="detail-close" type="button" aria-label="Close details">Close</button>
+  <p class="label" id="detail-meta"></p>
+  <h3 id="detail-title"></h3>
+  <p id="detail-text"></p>
+  <a class="btn" id="detail-link" href="#" target="_blank" rel="noopener noreferrer" hidden>View project</a>
+  <a class="btn btn--primary" id="detail-cta" href="#contact">Start a conversation</a>
+</dialog>
+
+<!--==================== FOOTER ====================-->
+<footer class="site-footer">
+  <a class="wordmark" href="#top">Iruma Vitale</a>
+  <p>&copy; <span id="year">2026</span> Iruma Vitale</p>
+  <button class="btn" id="back-to-top" type="button">Back to top</button>
+</footer>
+
+<!--==================== SCRIPT IMPORTS ====================-->
+<script src="assets/js/projects.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
